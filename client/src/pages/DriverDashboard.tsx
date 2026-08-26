@@ -100,6 +100,16 @@ export default function DriverDashboard() {
     { kw: ["टायर पंचर", "पंक्चर"], fault: "Flat Tyre", mechanic: "Tyre Specialist", conf: 95 },
     { kw: ["इंजन गर्म", "ओवरहीट"], fault: "Cooling System Issue", mechanic: "Engine Specialist", conf: 88 },
     { kw: ["ब्रेक"], fault: "Brake Failure", mechanic: "Brake Specialist", conf: 90 },
+    // Telugu keywords
+    { kw: ["బ్యాటరీ", "స్టార్ట్"], fault: "Battery Issue", mechanic: "Auto Electrician", conf: 92 },
+    { kw: ["టైర్", "పంచర్"], fault: "Flat Tyre", mechanic: "Tyre Specialist", conf: 95 },
+    { kw: ["వేడి", "ఇంజిన్"], fault: "Cooling System Issue", mechanic: "Engine Specialist", conf: 88 },
+    { kw: ["బ్రేక్"], fault: "Brake Failure", mechanic: "Brake Specialist", conf: 90 },
+    // Tamil keywords
+    { kw: ["பேட்டரி", "ஸ்டார்ட்"], fault: "Battery Issue", mechanic: "Auto Electrician", conf: 92 },
+    { kw: ["டயர்", "பஞ்சர்"], fault: "Flat Tyre", mechanic: "Tyre Specialist", conf: 95 },
+    { kw: ["சூடு", "இன்ஜின்"], fault: "Cooling System Issue", mechanic: "Engine Specialist", conf: 88 },
+    { kw: ["பிரேக்"], fault: "Brake Failure", mechanic: "Brake Specialist", conf: 90 },
   ];
 
   const runInlineAI = (text: string) => {
@@ -276,7 +286,7 @@ export default function DriverDashboard() {
                             type="text"
                             value={aiSymptom}
                             onChange={(e) => runInlineAI(e.target.value)}
-                            placeholder="Describe symptoms in English / ಕನ್ನಡ / हिंदी…"
+                            placeholder="Describe symptoms in English / ಕನ್ನಡ / हिंदी / తెలుగు / தமிழ்…"
                             className="w-full px-3 py-2 text-sm border border-gray-200 rounded-lg focus:border-accent focus:outline-none bg-white pr-8"
                           />
                           {aiLoading && <Loader2 className="absolute right-2 top-2.5 h-4 w-4 text-accent animate-spin" />}
